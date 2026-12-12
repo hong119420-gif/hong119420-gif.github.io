@@ -224,6 +224,35 @@ select{width:100%;height:46px;padding:0 11px;border:1px solid #dfe4ea;border-rad
 }
 /* ---- 외부 공유용 추가분 ---- */
 @media (min-width:700px){.b-actions{grid-template-columns:repeat(4,1fr)}}
+
+/* ---- 카다로그 다운로드 ---- */
+.cat-hub{display:grid;gap:8px;margin-top:14px}
+.cat-hub .btn{height:50px;border-radius:12px;font-size:13.5px}
+.cat-lead{margin-top:14px;background:#fff;border:1px solid #e6e9ee;border-radius:14px;padding:16px 15px}
+.cat-lead b{display:block;font-size:14.5px;font-weight:800;color:#10203a}
+.cat-lead p{margin-top:5px;font-size:12px;color:#68727f;line-height:1.65}
+.cat-lead .row{display:flex;flex-wrap:wrap;gap:6px;margin-top:11px}
+.cat-lead .row a{height:36px;padding:0 13px;display:inline-flex;align-items:center;border-radius:999px;border:1px solid #dfe4ea;font-size:12px;font-weight:700;color:#10203a;background:#fff}
+.cat-tabs{margin-top:14px}
+.cat-g{background:#fff;border:1px solid #e6e9ee;border-radius:12px;margin-top:9px;overflow:hidden}
+.cat-g>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:8px;padding:14px 15px;font-size:14px;font-weight:800;color:#10203a}
+.cat-g>summary::-webkit-details-marker{display:none}
+.cat-g>summary .cnt{margin-left:auto;font-family:'JetBrains Mono',monospace;font-size:9.5px;letter-spacing:.12em;color:#b3bac2;font-weight:500}
+.cat-g>summary::after{content:"";width:7px;height:7px;border-right:1.6px solid #8c1d2c;border-bottom:1.6px solid #8c1d2c;transform:rotate(45deg);margin:-4px 2px 0 2px;transition:transform .15s ease}
+.cat-g[open]>summary::after{transform:rotate(225deg);margin-top:4px}
+.cat-g>summary:hover{background:#f8fafb}
+.cat-list{display:grid;border-top:1px solid #eef1f4}
+.cat-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 15px;border-bottom:1px dashed #eef1f4;font-size:12.5px;font-weight:700;color:#2f3843}
+.cat-item:last-child{border-bottom:0}
+.cat-item:active{background:#f4f6f9}
+.cat-item b{font-weight:700}
+.cat-item .pdf{flex:0 0 auto;font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:.08em;color:#8c1d2c;background:#f8e9ec;border-radius:4px;padding:3px 6px;font-weight:700}
+@media (min-width:700px){
+  .cat-hub{grid-template-columns:1fr 1fr}
+  .cat-list{grid-template-columns:1fr 1fr}
+  .cat-item:nth-last-child(2){border-bottom:0}
+  .cat-item:nth-child(odd){border-right:1px dashed #eef1f4}
+}
 </style>
 </head>
 <body>
@@ -266,11 +295,12 @@ select{width:100%;height:46px;padding:0 11px;border:1px solid #dfe4ea;border-rad
     </div>
     <div class="menu">
       <a class="mi" href="#lineup"><span class="num">01</span><span class="t">라인업 보기</span><span class="d">세단 · SUV · 전기차</span></a>
-      <a class="mi" href="#promo"><span class="num">02</span><span class="t">12월 조건표</span><span class="d">MY26 · MY27 할인</span></a>
-      <a class="mi" href="#featured"><span class="num">03</span><span class="t">주력 모델</span><span class="d">GLS · GLB EV · V300d</span></a>
-      <a class="mi" href="#quote"><span class="num">04</span><span class="t">맞춤 견적 문의</span><span class="d">차종 · 구매 형태 선택</span></a>
-      <a class="mi" href="#about"><span class="num">05</span><span class="t">담당자 소개</span><span class="d">한성자동차 서초전시장</span></a>
-      <a class="mi" href="https://pf.kakao.com/_xnjixmX/chat" target="_blank" rel="noopener noreferrer"><span class="num">06</span><span class="t">카톡 상담</span><span class="d">카카오톡 채널 1:1 채팅</span></a>
+      <a class="mi" href="#catalog"><span class="num">02</span><span class="t">카다로그 다운로드</span><span class="d">전차종 · 가격표 PDF</span></a>
+      <a class="mi" href="#promo"><span class="num">03</span><span class="t">12월 조건표</span><span class="d">MY26 · MY27 할인</span></a>
+      <a class="mi" href="#featured"><span class="num">04</span><span class="t">주력 모델</span><span class="d">GLS · GLB EV · V300d</span></a>
+      <a class="mi" href="#quote"><span class="num">05</span><span class="t">맞춤 견적 문의</span><span class="d">차종 · 구매 형태 선택</span></a>
+      <a class="mi" href="#about"><span class="num">06</span><span class="t">담당자 소개</span><span class="d">한성자동차 서초전시장</span></a>
+      <a class="mi" href="https://pf.kakao.com/_xnjixmX/chat" target="_blank" rel="noopener noreferrer"><span class="num">07</span><span class="t">카톡 상담</span><span class="d">카카오톡 채널 1:1 채팅</span></a>
     </div>
   </div>
 </section>
@@ -309,6 +339,100 @@ select{width:100%;height:46px;padding:0 11px;border:1px solid #dfe4ea;border-rad
 <article class="car" data-cat="amg"><span class="cls">AMG · V-Class</span><h3>Mercedes-AMG</h3><p class="desc">GLE 53 · G 63 등 고성능 라인업</p><div class="car-foot"><span class="price ask">가격 상담<small>모델별 안내</small></span><button class="mini" type="button" data-model="Mercedes-AMG">견적 문의</button></div></article>
     </div>
     <p class="fine">표시 가격은 2026년 12월 기준 권장 소비자가(부가세 포함 · 개별소비세 5% 반영)이며, 연식·사양·재고에 따라 달라집니다. GLC 300 4MATIC 일렉트릭은 론치 에디션 2종 기준 가격으로 정부·지자체 보조금 대상에서 제외됩니다.</p>
+  </div>
+</section>
+
+
+<section class="sec" id="catalog">
+  <div class="wrap">
+    <div class="sec-h">
+      <div>
+        <p class="kicker">CATALOG</p>
+        <h2>카다로그 다운로드</h2>
+        <p class="sec-sub">세단 · SUV · 전기차 · AMG · 마이바흐까지 전차종 카다로그(PDF)와 2026년 12월 가격표를 바로 받으실 수 있습니다.</p>
+      </div>
+    </div>
+    <div class="cat-hub">
+      <a class="btn btn-solid" href="https://www.mercedes-benz.co.kr/passengercars/models/catalog.html" target="_blank" rel="noopener noreferrer">공식 전차종 카다로그 페이지</a>
+      <a class="btn btn-line" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/home/price-list/Mercedes-Benz-Korea-Price-List_261202.pdf" target="_blank" rel="noopener noreferrer">2026.12 차량 가격표 (PDF)</a>
+    </div>
+    <div class="cat-lead">
+      <b>메르세데스-벤츠 코리아 공식 카다로그</b>
+      <p>아래에서 차종을 펼쳐 PDF로 바로 받으실 수 있습니다. 모델별 사양·제원과 트림별 가격이 들어 있고, 파일은 수시로 개정됩니다. 개정판이 궁금하시면 공식 카다로그 페이지에서 최신본을 확인하세요.</p>
+      <div class="row">
+        <a href="https://www.mercedes-benz.co.kr/passengercars/models/price-list.html" target="_blank" rel="noopener noreferrer">공식 가격표 페이지</a>
+        <a href="tel:010-4747-3452">카다로그 대신 상담 받기</a>
+      </div>
+    </div>
+    <div class="cat-tabs">
+    <details class="cat-g" open>
+      <summary>세단 · 쿠페<span class="cnt">7</span></summary>
+      <div class="cat-list">
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/Mercedes-Benz_A-Class_Catalogue_20260424.pdf" target="_blank" rel="noopener noreferrer"><b>A-Class</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/Mercedes-Benz_The%20new%20A-Class%20Sedan_Catalogue_20260424.pdf" target="_blank" rel="noopener noreferrer"><b>A-Class 세단</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/Mercedes-Benz_C-Class_Catalogue_20260424.pdf" target="_blank" rel="noopener noreferrer"><b>C-Class</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/Mercedes-Benz_The%20new%20E-Class_Catalogue_20261201.pdf" target="_blank" rel="noopener noreferrer"><b>E-Class</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/Mercedes-Benz_S-Class_Catalogue_20260914.pdf" target="_blank" rel="noopener noreferrer"><b>S-Class</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20all-new%20CLA_catalogue_20261007.pdf" target="_blank" rel="noopener noreferrer"><b>CLA</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20all%20new%20CLE%20Coupe%20n%20CLE%20Cabriolet_Catalogue_20260921.pdf" target="_blank" rel="noopener noreferrer"><b>CLE 쿠페 · 카브리올레</b><span class="pdf">PDF</span></a>
+      </div>
+    </details>
+    <details class="cat-g" open>
+      <summary>SUV · 밴<span class="cnt">7</span></summary>
+      <div class="cat-list">
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/Mercedes-Benz_GLA_Catalogue_20260707.pdf" target="_blank" rel="noopener noreferrer"><b>GLA</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/Mercedes-Benz_The%20new%20GLB_Catalogue_20260813.pdf" target="_blank" rel="noopener noreferrer"><b>GLB</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20new%20GLC%20n%20GLC%20Coupe_Catalogue_20260424.pdf" target="_blank" rel="noopener noreferrer"><b>GLC · GLC 쿠페</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20new%20GLE_n_GLE_Coupe_Catalogue_20261118.pdf" target="_blank" rel="noopener noreferrer"><b>GLE · GLE 쿠페</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/Mercedes-Benz_The%20new%20GLS_Catalogue_20261118.pdf" target="_blank" rel="noopener noreferrer"><b>GLS</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20new%20G-Class_Catalogue_20261130.pdf" target="_blank" rel="noopener noreferrer"><b>G-Class</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20new%20V-Class_catalogue_20261029.pdf" target="_blank" rel="noopener noreferrer"><b>V-Class</b><span class="pdf">PDF</span></a>
+      </div>
+    </details>
+    <details class="cat-g">
+      <summary>전기차<span class="cnt">10</span></summary>
+      <div class="cat-list">
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20all%20new%20electric%20CLA_catalogue_20261126.pdf" target="_blank" rel="noopener noreferrer"><b>CLA 일렉트릭</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20all-new%20electric%20GLB_catalogue_20261028.pdf" target="_blank" rel="noopener noreferrer"><b>GLB 일렉트릭</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20all-new%20electric%20GLC_catalogue_20261016.pdf" target="_blank" rel="noopener noreferrer"><b>GLC 일렉트릭</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20new%20EQA_Catalogue_20260902.pdf" target="_blank" rel="noopener noreferrer"><b>EQA</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20new%20EQB_Catalogue_20260424.pdf" target="_blank" rel="noopener noreferrer"><b>EQB</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/Mercedes-Benz_EQE_Catalogue_20260429.pdf" target="_blank" rel="noopener noreferrer"><b>EQE</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20new%20EQE%20SUV_Catalogue_20260424.pdf" target="_blank" rel="noopener noreferrer"><b>EQE SUV</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20new%20EQS_Catalogue_20260424.pdf" target="_blank" rel="noopener noreferrer"><b>EQS</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/Mercedes-Benz_The%20new%20EQS%20SUV_Catalogue_20260907.pdf" target="_blank" rel="noopener noreferrer"><b>EQS SUV</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/G-Class%20with%20EQ%20Technology_Catalogue_20261130.pdf" target="_blank" rel="noopener noreferrer"><b>G-Class EQ Technology</b><span class="pdf">PDF</span></a>
+      </div>
+    </details>
+    <details class="cat-g">
+      <summary>AMG<span class="cnt">13</span></summary>
+      <div class="cat-list">
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20new%20Mercedes-AMG%20A-Class_Catalogue_20261127.pdf" target="_blank" rel="noopener noreferrer"><b>AMG A-Class</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20new%20Mercedes-AMG%20CLA_Catalogue_20260424.pdf" target="_blank" rel="noopener noreferrer"><b>AMG CLA</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20new%20Mercedes-AMG%20A-Class%20Sedan_Catalogue_20260424.pdf" target="_blank" rel="noopener noreferrer"><b>AMG A-Class 세단</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/Mercedes-AMG_SL_Catalogue_20261105.pdf" target="_blank" rel="noopener noreferrer"><b>AMG SL</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20new%20Mercedes-AMG%20GT%204Door_Catalogue_20260424.pdf" target="_blank" rel="noopener noreferrer"><b>AMG GT 4도어 쿠페</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20new%20Mercedes-AMG%20GT%20Coupe_Catalogue_20261209.pdf" target="_blank" rel="noopener noreferrer"><b>AMG GT 쿠페</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20all-new%20AMG%20CLE%20Coupe_catalogue_20260921.pdf" target="_blank" rel="noopener noreferrer"><b>AMG CLE 쿠페</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20all-new%20AMG%20CLE%20Cabriolet_catalogue_20260921.pdf" target="_blank" rel="noopener noreferrer"><b>AMG CLE 카브리올레</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/Mercedes-AMG%20E-Class_Catalogue_20260519.pdf" target="_blank" rel="noopener noreferrer"><b>AMG E-Class</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20new%20Mercedes-AMG%20GLB_20260716.pdf" target="_blank" rel="noopener noreferrer"><b>AMG GLB</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20new%20Mercedes-AMG%20GLC%20n%20GLC%20Coupe_Catalogue_20260424.pdf" target="_blank" rel="noopener noreferrer"><b>AMG GLC · GLC 쿠페</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/Mercedes-AMG%20GLE%20n%20GLE%20Coupe_Catalogue_20260619.pdf" target="_blank" rel="noopener noreferrer"><b>AMG GLE · GLE 쿠페</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20new%20Mercedes-AMG%20G-Class_Catalogue_20261130.pdf" target="_blank" rel="noopener noreferrer"><b>AMG G-Class</b><span class="pdf">PDF</span></a>
+      </div>
+    </details>
+    <details class="cat-g">
+      <summary>마이바흐<span class="cnt">4</span></summary>
+      <div class="cat-list">
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The_new_Mercedes-Maybach_S-Class_Catalogue_20260811.pdf" target="_blank" rel="noopener noreferrer"><b>Maybach S-Class</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20new%20Mercedes-Maybach%20GLS_catalogue_20260622.pdf" target="_blank" rel="noopener noreferrer"><b>Maybach GLS</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20all-new%20Mercedes-Maybach%20EQS%20SUV_Catalogue_20261126.pdf" target="_blank" rel="noopener noreferrer"><b>Maybach EQS SUV</b><span class="pdf">PDF</span></a>
+      <a class="cat-item" href="https://www.mercedes-benz.co.kr/content/dam/south-korea/passenger-cars/model/catalog/2026/The%20all-new%20Mercedes-Maybach%20SL_Catalogue_20260424.pdf" target="_blank" rel="noopener noreferrer"><b>Maybach SL</b><span class="pdf">PDF</span></a>
+      </div>
+    </details>
+    </div>
+    <p class="fine">카다로그는 메르세데스-벤츠 코리아가 공개 배포하는 PDF로 연결됩니다(2026년 12월 확인). 개정 시 파일 주소가 바뀔 수 있으니, 열리지 않으면 위 <b>공식 전차종 카다로그 페이지</b>를 눌러 주세요. 문의는 홍정훈 부장 010-4747-3452.</p>
   </div>
 </section>
 
