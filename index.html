@@ -104,8 +104,8 @@ section[id]{scroll-margin-top:60px}
 
 /* promo */
 .promo{background:#fff;border:1px solid #e6e9ee;border-radius:14px;overflow:hidden}
-.ptabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:6px;background:#f2f4f7}
-.ptab{height:42px;border-radius:10px;font-size:12.5px;font-weight:700;color:#68727f;letter-spacing:-.01em}
+.ptabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:6px;background:#f2f4f7}
+.ptab{height:44px;border-radius:10px;font-size:11.5px;font-weight:700;color:#68727f;letter-spacing:-.01em}
 .ptab.is-on{background:#fff;color:#10203a;box-shadow:0 1px 3px rgba(16,32,58,.12)}
 .ptab small{display:block;font-size:9.5px;font-weight:500;letter-spacing:.08em;color:#9aa4b1;margin-top:1px}
 .ptab.is-on small{color:#8c1d2c}
@@ -296,7 +296,7 @@ select{width:100%;height:46px;padding:0 11px;border:1px solid #dfe4ea;border-rad
     <div class="menu">
       <a class="mi" href="#lineup"><span class="num">01</span><span class="t">라인업 보기</span><span class="d">세단 · SUV · 전기차</span></a>
       <a class="mi" href="#catalog"><span class="num">02</span><span class="t">카다로그 다운로드</span><span class="d">전차종 · 가격표 PDF</span></a>
-      <a class="mi" href="#promo"><span class="num">03</span><span class="t">1월 프로모션</span><span class="d">변경 · 신규 · 로열티</span></a>
+      <a class="mi" href="#promo"><span class="num">03</span><span class="t">1월 프로모션</span><span class="d">MY26 · MY27 전체 조건</span></a>
       <a class="mi" href="#featured"><span class="num">04</span><span class="t">주력 모델</span><span class="d">GLS · GLB EV · V300d</span></a>
       <a class="mi" href="#quote"><span class="num">05</span><span class="t">맞춤 견적 문의</span><span class="d">차종 · 구매 형태 선택</span></a>
       <a class="mi" href="#about"><span class="num">06</span><span class="t">담당자 소개</span><span class="d">한성자동차 서초전시장</span></a>
@@ -466,44 +466,107 @@ select{width:100%;height:46px;padding:0 11px;border:1px solid #dfe4ea;border-rad
       <div>
         <p class="kicker">JANUARY 2027</p>
         <h2>2027년 1월 이달의 프로모션</h2>
-        <p class="sec-sub">12월 대비 달라진 1월 현금 할인 · 로열티 · 신규 고객 캠페인입니다. 전체 트림 조건표는 확인 중이며, 표시되지 않은 모델·트림은 상담 시 최신 1월 조건으로 안내합니다.</p>
+        <p class="sec-sub">2026년 12월 조건표를 기준으로 1월 변경·신규 항목을 반영한 MY26 · MY27 전체 조건표입니다. 별도 변경·종료 언급이 없는 모델·트림은 기존 조건을 유지하며, 추가 자료 확인 시 순차 업데이트됩니다.</p>
       </div>
     </div>
     <div class="promo">
       <div class="ptabs" role="tablist" aria-label="1월 프로모션 구분">
-        <button class="ptab is-on" type="button" role="tab" aria-selected="true" data-panel="cash">현금 할인<small>인상 · 신규 5건</small></button>
-        <button class="ptab" type="button" role="tab" aria-selected="false" data-panel="loyalty">로열티 · 캠페인<small>K2K · 신규 고객 6건</small></button>
+        <button class="ptab is-on" type="button" role="tab" aria-selected="true" data-panel="my26">MY26 조건<small>26년식 · 16트림</small></button>
+        <button class="ptab" type="button" role="tab" aria-selected="false" data-panel="my27">MY27 조건<small>27년식 · 15개 모델</small></button>
+        <button class="ptab" type="button" role="tab" aria-selected="false" data-panel="campaign">1월 캠페인<small>K2K · 신규 고객</small></button>
       </div>
-      <div class="ppanel" data-panel="cash">
-        <div class="phead"><span>모델 · 트림</span><span>권장 소비자가</span><span>1월 기본 현금 할인</span><span>기본 할인율</span></div>
-<div class="pghead"><b>현금 할인 인상</b><span>2026년 12월 → 2027년 1월</span></div>
-<div class="prow best"><div class="pm">MY26 M-AMG E 53 4MATIC+<span class="badge">인상</span></div><div class="pp"><span class="pl">권장</span>1억 4,840만 원</div><div class="pb"><i>12월 기본 10% → 1월 기본 15% (+5%p 인상)</i><b>MBM JC 종료 (조인트 조건 미적용)</b></div><div class="pf">15%<small>기본 현금 할인</small></div></div>
-<div class="prow"><div class="pm">MY27 CLE 200 Coupé · Cabriolet<span class="badge">인상</span></div><div class="pp"><span class="pl">권장</span>7,760만 원부터</div><div class="pb"><i>12월 기본 2% → 1월 기본 6% (+4%p 인상)</i><b>쿠페 7,760만 원 · 카브리올레 8,410만 원 (권장 소비자가)</b></div><div class="pf">6%<small>기본 현금 할인</small></div></div>
-<div class="pghead"><b>1월 신규 투입</b><span>기본 현금 할인 신규 · 3개 모델</span></div>
-<div class="prow"><div class="pm">MY27 E 220 d 4MATIC AVANTGARDE<span class="badge">신규</span></div><div class="pp"><span class="pl">권장</span>8,750만 원</div><div class="pb"><i>1월 신규 · 재구매 +1% · 트레이드인 +1%</i><b>기본 현금 6%</b></div><div class="pf">6%<small>기본 현금 할인</small></div></div>
-<div class="prow"><div class="pm">MY27 E 350 e 4MATIC EXCLUSIVE<span class="badge">신규</span></div><div class="pp">가격 상담</div><div class="pb"><i>1월 신규 · 재구매 +1% · 트레이드인 +1%</i><b>기본 현금 7%</b></div><div class="pf">7%<small>기본 현금 할인</small></div></div>
-<div class="prow"><div class="pm">MY27 GLC 220 d 4MATIC<span class="badge">신규</span></div><div class="pp"><span class="pl">권장</span>8,220만 원</div><div class="pb"><i>1월 신규 · 재구매 +1% · 트레이드인 +1% · 타사 +1%</i><b>기본 현금 5%</b></div><div class="pf">5%<small>기본 현금 할인</small></div></div>
+<div class="ppanel" data-panel="my26">
+        <div class="phead"><span>모델 · 트림</span><span>권장 소비자가</span><span>1월 혜택 (기본 + MBM)</span><span>예상 실구매가</span></div>
+<div class="pgroup">
+<div class="pghead"><b>E 200</b><span>2.0 직렬 4기통 + 48V · 204마력</span></div>
+<div class="prow best"><div class="pm">EXCLUSIVE<span class="badge">추천</span></div><div class="pp"><span class="pl">권장</span>7,750만 원</div><div class="pb"><i>기본 15% + MBM 5%</i><b>총 20% · 1,550만 원</b></div><div class="pf">6,200만 원<small>예상 실구매가</small></div></div>
+<div class="prow"><div class="pm">AVANTGARDE</div><div class="pp"><span class="pl">권장</span>7,750만 원</div><div class="pb"><i>기본 16% (MBM 없음)</i><b>총 16% · 1,240만 원</b></div><div class="pf">6,510만 원<small>예상 실구매가</small></div></div>
+<div class="prow"><div class="pm">AMG Line</div><div class="pp"><span class="pl">권장</span>8,100만 원</div><div class="pb"><i>기본 15% + MBM 4%</i><b>총 19% · 1,539만 원</b></div><div class="pf">6,561만 원<small>예상 실구매가</small></div></div>
+</div>
+<div class="pgroup">
+<div class="pghead"><b>GLC 300 4MATIC</b><span>2.0 직렬 4기통 + 48V · 258마력 · 4MATIC</span></div>
+<div class="prow best"><div class="pm">AMG Line<span class="badge">추천</span></div><div class="pp"><span class="pl">권장</span>9,250만 원</div><div class="pb"><i>기본 12% + MBM 4%</i><b>총 16% · 1,480만 원</b></div><div class="pf">7,770만 원<small>예상 실구매가</small></div></div>
+<div class="prow"><div class="pm">AVANTGARDE</div><div class="pp"><span class="pl">권장</span>8,250만 원</div><div class="pb"><i>기본 7% + MBM 4%</i><b>총 11% · 907.5만 원</b></div><div class="pf">7,342.5만 원<small>예상 실구매가</small></div></div>
+<div class="prow"><div class="pm">쿠페 AMG Line</div><div class="pp"><span class="pl">권장</span>9,690만 원</div><div class="pb"><i>기본 9% + MBM 4%</i><b>총 13% · 1,259.7만 원</b></div><div class="pf">8,430.3만 원<small>예상 실구매가</small></div></div>
+</div>
+<div class="pgroup">
+<div class="pghead"><b>E 300 4MATIC</b><span>2.0 직렬 4기통 + 48V · 258마력 · 4MATIC</span></div>
+<div class="prow"><div class="pm">EXCLUSIVE</div><div class="pp"><span class="pl">권장</span>9,480만 원</div><div class="pb"><i>기본 10% + MBM 4%</i><b>총 14% · 1,327.2만 원</b></div><div class="pf">8,152.8만 원<small>예상 실구매가</small></div></div>
+<div class="prow"><div class="pm">AMG Line</div><div class="pp"><span class="pl">권장</span>9,900만 원</div><div class="pb"><i>기본 10% + MBM 4%</i><b>총 14% · 1,386만 원</b></div><div class="pf">8,514만 원<small>예상 실구매가</small></div></div>
+</div>
+<div class="pgroup">
+<div class="pghead"><b>GLB 250 4MATIC</b><span>2.0 직렬 4기통 + 48V · 224마력 · 7인승</span></div>
+<div class="prow"><div class="pm">기본</div><div class="pp"><span class="pl">권장</span>7,200만 원</div><div class="pb"><i>기본 13% + MBM 5%</i><b>총 18% · 1,296만 원</b></div><div class="pf">5,904만 원<small>예상 실구매가</small></div></div>
+</div>
+<div class="pgroup">
+<div class="pghead"><b>GLE 350 4MATIC</b><span>2.0 직렬 4기통 + 48V · 258마력 · 4MATIC</span></div>
+<div class="prow"><div class="pm">기본</div><div class="pp"><span class="pl">권장</span>1억 1,800만 원</div><div class="pb"><i>기본 14% (MBM 없음)</i><b>총 14% · 1,652만 원</b></div><div class="pf">1억 148만 원<small>예상 실구매가</small></div></div>
+</div>
+<div class="pgroup">
+<div class="pghead"><b>GLE 450 4MATIC 쿠페</b><span>3.0 직렬 6기통 + 48V · 381마력 · 4MATIC</span></div>
+<div class="prow best"><div class="pm">AMG Line<span class="badge">추천</span></div><div class="pp"><span class="pl">권장</span>1억 4,250만 원</div><div class="pb"><i>기본 15% + MBM 4%</i><b>총 19% · 2,707.5만 원</b></div><div class="pf">1억 1,542.5만 원<small>예상 실구매가</small></div></div>
+</div>
+<div class="pgroup">
+<div class="pghead"><b>S 450 4MATIC</b><span>3.0 직렬 6기통 + 48V · 381마력 · 4MATIC</span></div>
+<div class="prow"><div class="pm">SWB</div><div class="pp"><span class="pl">권장</span>1억 6,100만 원</div><div class="pb"><i>기본 7% + MBM 4%</i><b>총 11% · 1,771만 원</b></div><div class="pf">1억 4,329만 원<small>예상 실구매가</small></div></div>
+<div class="prow"><div class="pm">Long</div><div class="pp"><span class="pl">권장</span>1억 9,300만 원</div><div class="pb"><i>기본 10% (MBM 없음)</i><b>총 10% · 1,930만 원</b></div><div class="pf">1억 7,370만 원<small>예상 실구매가</small></div></div>
+</div>
+<div class="pgroup">
+<div class="pghead"><b>M-AMG E 53 4MATIC+</b><span>1월 기본 현금 15% 인상 · MBM JC 종료(미적용)</span></div>
+<div class="prow"><div class="pm">기본<span class="badge">인상</span></div><div class="pp"><span class="pl">권장</span>1억 4,840만 원</div><div class="pb"><i>12월 기본 10% → 1월 기본 15% (+5%p 인상) · MBM JC 종료(미적용)</i><b>총 15% · 2,226만 원</b></div><div class="pf">1억 2,614만 원<small>예상 실구매가</small></div></div>
+</div>
+<div class="pgroup">
+<div class="pghead"><b>Maybach SL 680</b><span>MM SL 680 · 1월 재구매 9% · 타 브랜드 고객 +7% 신규</span></div>
+<div class="prow"><div class="pm">기본<span class="badge">강화</span></div><div class="pp"><span class="pl">권장</span>3억 4,400만 원</div><div class="pb"><i>재구매 2% → 9% (+7%p) · 타 브랜드 고객 +7% 신규</i><b>재구매 9% · 3,096만 원</b></div><div class="pf">3억 1,304만 원*<small>재구매 9% 적용 시</small></div></div>
+</div>
+<div class="pgroup">
+<div class="pghead"><b>EQS 580 4MATIC SUV</b><span>1월 재구매 9% · 타 브랜드 고객 +7% 신규</span></div>
+<div class="prow"><div class="pm">기본<span class="badge">강화</span></div><div class="pp"><span class="pl">권장</span>1억 9,200만 원</div><div class="pb"><i>재구매 2% → 9% (+7%p) · 타 브랜드 고객 +7% 신규</i><b>재구매 9% · 1,728만 원</b></div><div class="pf">1억 7,472만 원*<small>재구매 9% 적용 시</small></div></div>
+</div>
+
       </div>
-      <div class="ppanel" data-panel="loyalty" hidden>
-        <div class="phead"><span>모델 · 프로그램</span><span>권장 소비자가</span><span>1월 로열티 · 캠페인</span><span>혜택</span></div>
-<div class="pghead"><b>로열티 · K2K 강화</b><span>재구매 · 타 브랜드 고객</span></div>
-<div class="prow"><div class="pm">MY26 Maybach SL 680<span class="badge">강화</span></div><div class="pp"><span class="pl">권장</span>3억 4,400만 원</div><div class="pb"><i>재구매 2% → 9% (+7%p) · 타 브랜드 고객 +7% 신규</i><b>재구매 9% · 타 브랜드 고객 +7%</b></div><div class="pf">9%<small>재구매 할인</small></div></div>
-<div class="prow"><div class="pm">MY26 EQS 580 4MATIC SUV<span class="badge">강화</span></div><div class="pp"><span class="pl">권장</span>1억 9,200만 원</div><div class="pb"><i>재구매 2% → 9% (+7%p) · 타 브랜드 고객 +7% 신규</i><b>재구매 9% · 타 브랜드 고객 +7%</b></div><div class="pf">9%<small>재구매 할인</small></div></div>
-<div class="prow"><div class="pm">MY27 S-Class 전 트림 (MM 포함)<span class="badge">K2K</span></div><div class="pp"><span class="pl">권장</span>1억 5,400만 원부터</div><div class="pb"><i>기존 E-Class 이상 보유 고객 재구매 K2K · K2K MBM JC 적용 · 주유바우처·여행상품권 100만 원 (MBM 리텐션·K2K 운용리스/장기렌트)</i><b>재구매 +4% / 트레이드인 +3% / 타사 +2%</b></div><div class="pf">+4%<small>재구매 K2K</small></div></div>
-<div class="pghead"><b>1월 신규 고객 캠페인</b><span>Trade-up · MBM 조인트 · 전기차 온라인</span></div>
+      <div class="ppanel" data-panel="my27" hidden>
+        <div class="phead"><span>모델 · 트림</span><span>권장 소비자가</span><span>1월 조건 (현금 + 금융)</span><span>예상 실구매가</span></div>
+<div class="pgroup">
+<div class="prow best"><div class="pm">E 200 EXCLUSIVE<span class="badge">추천</span></div><div class="pp"><span class="pl">권장</span>7,750만 원</div><div class="pb"><i>현금 14% + 금융 4%</i><b>최대 18% · 1,395만 원</b></div><div class="pf">6,355만 원<small>현금 6,665만 원</small></div></div>
+<div class="prow"><div class="pm">E 200 AMG Line</div><div class="pp"><span class="pl">권장</span>8,100만 원</div><div class="pb"><i>현금 14% + 금융 3%</i><b>최대 17% · 1,377만 원</b></div><div class="pf">6,723만 원<small>현금 6,966만 원</small></div></div>
+<div class="prow"><div class="pm">E 300 4MATIC EXCLUSIVE</div><div class="pp"><span class="pl">권장</span>9,480만 원</div><div class="pb"><i>현금 10% + 금융 4%</i><b>최대 14% · 1,327만 원</b></div><div class="pf">8,152만 원<small>현금 8,532만 원</small></div></div>
+<div class="prow"><div class="pm">E 300 4MATIC AMG Line</div><div class="pp"><span class="pl">권장</span>1억 10만 원</div><div class="pb"><i>현금 10% + 금융 4%</i><b>최대 14% · 1,401만 원</b></div><div class="pf">8,608만 원<small>현금 9,009만 원</small></div></div>
+<div class="prow"><div class="pm">GLC 300 4MATIC AVANTGARDE</div><div class="pp"><span class="pl">권장</span>8,250만 원</div><div class="pb"><i>현금 11% + 금융 1%</i><b>최대 12% · 990만 원</b></div><div class="pf">7,260만 원<small>현금 7,342만 원</small></div></div>
+<div class="prow"><div class="pm">GLC 300 4MATIC AMG Line</div><div class="pp"><span class="pl">권장</span>9,550만 원</div><div class="pb"><i>현금 11% + 금융 1%</i><b>최대 12% · 1,146만 원</b></div><div class="pf">8,404만 원<small>현금 8,499만 원</small></div></div>
+<div class="prow"><div class="pm">GLC 300 4MATIC 쿠페 AMG Line</div><div class="pp"><span class="pl">권장</span>9,790만 원</div><div class="pb"><i>현금 11% + 금융 1%</i><b>최대 12% · 1,175만 원</b></div><div class="pf">8,615만 원<small>현금 8,713만 원</small></div></div>
+<div class="prow"><div class="pm">GLE 450 4MATIC AMG Line<span class="badge">JC 신규</span></div><div class="pp"><span class="pl">권장</span>1억 3,670만 원</div><div class="pb"><i>현금 5% · 금융 추가 없음 · 1월 MBM 조인트(JC) 신규</i><b>5% · 683만 원</b></div><div class="pf">1억 2,986만 원<small>현금 1억 2,986만 원</small></div></div>
+<div class="prow ask"><div class="pm">GLE 450 4MATIC 쿠페<span class="badge">JC 신규</span></div><div class="pp"><span class="pl">권장</span>1억 4,080만 원</div><div class="pb"><i>27년식 5% 대상 아님 · 1월 MBM 조인트(JC) 신규</i><b>조건 상담</b></div><div class="pf muted">상담 확인<small>재고·조건 문의</small></div></div>
+<div class="prow ask"><div class="pm">GLS 450 4MATIC / AMG Line<span class="badge">JC 신규</span></div><div class="pp"><span class="pl">권장</span>1억 5,200만 원~</div><div class="pb"><i>11월 16일 신규 출시 · 1월 MBM 조인트(JC) 신규(6인승 포함)</i><b>조건 상담</b></div><div class="pf muted">상담 확인<small>재고·조건 문의</small></div></div>
+<div class="prow"><div class="pm">S 450 4MATIC SWB<span class="badge">K2K</span></div><div class="pp"><span class="pl">권장</span>1억 6,240만 원</div><div class="pb"><i>기본 할인 없음 · 1월 MY27 S-Class 전 트림(MM 포함) 재구매 K2K · 기존 E-Class 이상 보유 고객 · K2K MBM JC / 주유바우처·여행상품권 100만 원 (MBM 리텐션·K2K 운용리스/장기렌트)</i><b>재구매 +4% / 트레이드인 +3% / 타사 +2%</b></div><div class="pf">1억 5,590.4만 원*<small>재구매 +4% 적용 시</small></div></div>
+<div class="pghead"><b>1월 변경 · 신규 투입</b><span>기존 조건표에 없던 1월 변경 · 신규 모델 (CLE 200 · E 220 d · E 350 e · GLC 220 d)</span></div>
+<div class="prow"><div class="pm">CLE 200 Coupé · Cabriolet<span class="badge">인상</span></div><div class="pp"><span class="pl">권장</span>7,760만 원부터</div><div class="pb"><i>12월 기본 2% → 1월 기본 6% (+4%p 인상) · 쿠페 7,760만 원 · 카브리올레 8,410만 원</i><b>기본 6% · 쿠페 465.6만 원~</b></div><div class="pf">7,294.4만 원부터<small>기본 6% 적용 시 · 카브리올레 7,905.4만 원</small></div></div>
+<div class="prow"><div class="pm">E 220 d 4MATIC AVANTGARDE<span class="badge">신규</span></div><div class="pp"><span class="pl">권장</span>8,750만 원</div><div class="pb"><i>1월 신규 투입 · 재구매 +1% · 트레이드인 +1%</i><b>기본 현금 6% · 525만 원</b></div><div class="pf">8,225만 원<small>기본 6% 적용 시</small></div></div>
+<div class="prow"><div class="pm">E 350 e 4MATIC EXCLUSIVE<span class="badge">신규</span></div><div class="pp">가격 상담</div><div class="pb"><i>1월 신규 투입 · 재구매 +1% · 트레이드인 +1%</i><b>기본 현금 7%</b></div><div class="pf muted">상담 확인<small>MY27 조건·재고 문의</small></div></div>
+<div class="prow"><div class="pm">GLC 220 d 4MATIC<span class="badge">신규</span></div><div class="pp"><span class="pl">권장</span>8,220만 원</div><div class="pb"><i>1월 신규 투입 · 재구매 +1% · 트레이드인 +1% · 타사 +1%</i><b>기본 현금 5% · 411만 원</b></div><div class="pf">7,809만 원<small>기본 5% 적용 시</small></div></div>
+
+</div>
+      </div>
+      <div class="ppanel" data-panel="campaign" hidden>
+        <div class="phead"><span>프로그램</span><span>대상</span><span>내용</span><span>혜택</span></div>
+<div class="pghead"><b>로열티 · K2K</b><span>기존 E-Class 이상 보유 고객 재구매 K2K</span></div>
+<div class="prow"><div class="pm">MY27 S-Class 전 트림 (MM 포함)<span class="badge">K2K</span></div><div class="pp"><span class="pl">대상</span>기존 E-Class 이상 보유 고객</div><div class="pb"><i>재구매 K2K 프로그램 · K2K MBM JC 적용 · 주유바우처·여행상품권 100만 원 (MBM 리텐션·K2K 운용리스/장기렌트)</i><b>재구매 +4% / 트레이드인 +3% / 타사 +2%</b></div><div class="pf">+4%<small>재구매 K2K</small></div></div>
+<div class="pghead"><b>1월 신규 고객 캠페인</b><span>Trade-up · MBM 조인트 · 전기차 온라인 스페셜</span></div>
 <div class="prow"><div class="pm">E 300 Trade-up<span class="badge">+5%</span></div><div class="pp"><span class="pl">대상</span>MY26·27 E 300 (EX / AMG Line)</div><div class="pb"><i>기존 E 300 미만 벤츠 보유 고객이 인증중고차(Certified) 매각 후 신차 출고 시 · Cash Retention/Trade-in 중복 O, Conquest 중복 X</i><b>추가 +5%</b></div><div class="pf">+5%<small>추가 혜택</small></div></div>
-<div class="prow"><div class="pm">MY27 MBM 조인트(JC)<span class="badge">신규</span></div><div class="pp"><span class="pl">대상</span>GLE 450 4MATIC · GLS 450 4MATIC</div><div class="pb"><i>GLE 450 4MATIC(AMG Line · 쿠페), GLS 450 4MATIC(6인승 포함 · AMG Line)에 MBM JC 추가</i><b>MBM JC 신규 적용</b></div><div class="pf">JC<small>MBM 조인트</small></div></div>
+<div class="prow"><div class="pm">MY27 MBM 조인트(JC) 신규<span class="badge">신규</span></div><div class="pp"><span class="pl">대상</span>GLE 450 4MATIC · GLS 450 4MATIC</div><div class="pb"><i>GLE 450 4MATIC(AMG Line · 쿠페), GLS 450 4MATIC(6인승 포함 · AMG Line)에 MBM JC 추가</i><b>MBM JC 신규 적용</b></div><div class="pf">JC<small>MBM 조인트</small></div></div>
 <div class="prow"><div class="pm">전기차 온라인 스페셜<span class="badge">신규</span></div><div class="pp"><span class="pl">대상</span>온라인 스토어 전기차 구매 상담</div><div class="pb"><i>구매 상담 완료 시 스타벅스 2만 원권(500명) · 당월 출고 시 Tmap 충전 바우처 30만 원(30명)</i><b>스타벅스 2만 원권 + Tmap 30만 원</b></div><div class="pf">30만 원<small>Tmap 충전 바우처</small></div></div>
       </div>
-      <p class="pnote">2027년 1월 프로모션은 2026년 12월 조건에서 달라진 변경·신규 항목과 종료된 혜택을 반영한 것입니다. <b>1월 전체 트림별 조건표는 확인 중</b>이며, 위에 표시되지 않은 모델·트림은 <b>상담 시 최신 1월 조건</b>으로 안내드립니다. 2027년식(MY27) 차량 가격은 기존과 동일(변동 없음)이고, 표시된 권장 소비자가는 공식 차량 가격표(2026.12.24 최신본) 기준입니다. 실제 적용 조건은 계약 시점 · 사양 · 재고 및 금융 프로그램에 따라 달라질 수 있습니다.</p>
+      <p class="pnote">권장 소비자가는 부가세 포함 · 개별소비세 5% 기준입니다. <b>MY26</b> 혜택은 기본 할인과 MBM 금융 할인을 합산한 금액이고, 실구매가는 MBM 금융(할부·리스) 이용 시 적용가입니다. 일시불 구매 시에는 기본 할인만 적용됩니다. <b>MY27</b> 조건은 기존 공개 자료와 MB코리아 가격표를 대조한 값이며, 2027년식(MY27) 차량 가격은 기존과 동일(변동 없음)입니다. 표시 가격은 공식 차량 가격표(2026.12.24 최신본) 기준입니다. <b>별도 변경·종료 언급이 없는 모델·트림은 기존 조건을 유지한 2027년 1월 기준 안내이며, 추가 자료 확인 시 순차 업데이트됩니다.</b> 실제 적용 조건은 계약 시점 · 사양 · 재고 및 금융 프로그램에 따라 달라질 수 있습니다. <b>*</b> MY26 Maybach SL 680 · EQS 580 4MATIC SUV는 재구매 고객 9% 적용가, MY27 S 450 4MATIC SWB는 S-Class 재구매 K2K(재구매 +4%) 적용가 기준입니다.</p>
     </div>
     <div class="guides">
-<div class="gd"><span class="gn">01</span><div><b>M-AMG E 53 · 기본 현금 15%로 인상</b><p>12월 기본 10%에서 5%p 올라 15%입니다. 대신 MBM JC는 종료되어 조인트 조건은 함께 적용되지 않습니다.</p></div></div>
-<div class="gd"><span class="gn">02</span><div><b>CLE 200 쿠페 · 카브리올레 · 기본 6%</b><p>12월 기본 2%에서 4%p 인상되어 6%입니다. 권장 소비자가는 쿠페 7,760만 원, 카브리올레 8,410만 원(MY27)입니다.</p></div></div>
-<div class="gd"><span class="gn">03</span><div><b>1월에 새로 열린 세 모델</b><p>E 220 d 4MATIC AVANTGARDE 6%, E 350 e 4MATIC EXCLUSIVE 7%, GLC 220 d 4MATIC 5% 기본 현금 할인이 새로 적용됩니다. 세 모델 모두 재구매 +1%·트레이드인 +1%, GLC 220 d 4MATIC은 타사 +1%까지 더해집니다.</p></div></div>
-<div class="gd"><span class="gn">04</span><div><b>S-Class 재구매 K2K · 재구매 +4% + 100만 원</b><p>기존 E-Class 이상 보유 고객이 MY27 S-Class 전 트림(MM 포함)을 재구매하면 +4%, 트레이드인 +3%, 타사 +2%에 K2K MBM JC와 주유바우처·여행상품권 100만 원(MBM 리텐션·K2K 운용리스/장기렌트)이 적용됩니다.</p></div></div>
-<div class="gd"><span class="gn">05</span><div><b>SL 680 · EQS 580 · 재구매 9% · 타 브랜드 +7%</b><p>MY26 Maybach SL 680과 EQS 580 4MATIC SUV는 재구매 할인이 2%에서 9%로 올랐고, 타 브랜드 고객도 +7%를 받습니다.</p></div></div>
-<div class="gd"><span class="gn">06</span><div><b>E 300 Trade-up +5% · 전기차 온라인 스페셜</b><p>기존 E 300 미만 벤츠 보유 고객이 인증중고차(Certified)를 매각하고 MY26·27 E 300(EX/AMG Line)을 출고하면 +5%입니다(Cash Retention·Trade-in 중복 O, Conquest 중복 X). 온라인 스토어 전기차 구매 상담 완료 시 스타벅스 2만 원권(500명), 당월 출고 시 Tmap 충전 바우처 30만 원(30명)이 제공됩니다.</p></div></div>
+<div class="gd"><span class="gn">01</span><div><b>E클래스 · 연식 차 155만 원</b><p>27년식 E 200 EXCLUSIVE 6,355만 원, 26년식 6,200만 원. 색상과 즉시출고가 먼저라면 27년식, 최저가라면 26년식입니다.</p></div></div>
+<div class="gd"><span class="gn">02</span><div><b>GLC 300 · 연식별 634만 원 차이</b><p>27년식 GLC 300 할인 11%(금융 시 12%). AMG Line 기준 26년식 7,770만 원, 27년식 8,404만 원으로 634만 원 차이입니다.</p></div></div>
+<div class="gd"><span class="gn">03</span><div><b>GLE · GLS · S · 세대 변경</b><p>27년식은 새 세대라 할인 폭이 작습니다. 26년식과 2,000만 원 안팎 차이가 나므로 세대 변경을 감안해 고르셔야 합니다. 1월부터 GLE 450 · GLS 450에는 MBM 조인트(JC)가 새로 적용됩니다.</p></div></div>
+<div class="gd"><span class="gn">04</span><div><b>GLB 250 · 27년식 없음</b><p>27년식 가솔린 GLB는 가격표에 없어 26년식 18%(5,904만 원)가 유일합니다. 재고 소진이 빨라 색상 확인이 필요합니다.</p></div></div>
+<div class="gd"><span class="gn">05</span><div><b>1월 변경 · M-AMG E 53 15% · CLE 200 6%</b><p>M-AMG E 53 4MATIC+는 기본 10%에서 15%로 올랐고 MBM JC는 종료(미적용)입니다. CLE 200 쿠페·카브리올레는 기본 2%에서 6%로 올랐습니다.</p></div></div>
+<div class="gd"><span class="gn">06</span><div><b>1월 신규 투입 3개 모델</b><p>E 220 d 4MATIC AVANTGARDE 6%, E 350 e 4MATIC EXCLUSIVE 7%, GLC 220 d 4MATIC 5%가 기본 현금 할인으로 새로 열렸습니다. 세 모델 모두 재구매 +1%·트레이드인 +1%, GLC 220 d 4MATIC은 타사 +1%까지 더해집니다.</p></div></div>
+<div class="gd"><span class="gn">07</span><div><b>1월 로열티 · S-Class K2K · SL 680 · EQS 580 9%</b><p>기존 E-Class 이상 보유 고객이 MY27 S-Class 전 트림(MM 포함)을 재구매하면 K2K로 재구매 +4%·트레이드인 +3%·타사 +2%, K2K MBM JC, 주유바우처·여행상품권 100만 원이 적용됩니다. MY26 Maybach SL 680과 EQS 580 4MATIC SUV는 재구매 9%, 타 브랜드 고객 +7%입니다.</p></div></div>
+<div class="gd"><span class="gn">08</span><div><b>1월 캠페인 · E 300 Trade-up +5% · 전기차 온라인 스페셜</b><p>기존 E 300 미만 벤츠 보유 고객이 인증중고차(Certified)를 매각하고 MY26·27 E 300(EX/AMG Line)을 출고하면 +5%입니다(Cash Retention·Trade-in 중복 O, Conquest 중복 X). 온라인 스토어 전기차 구매 상담 완료 시 스타벅스 2만 원권(500명), 당월 출고 시 Tmap 충전 바우처 30만 원(30명)이 제공됩니다.</p></div></div>
     </div>
   </div>
 </section>
